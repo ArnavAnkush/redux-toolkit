@@ -1,0 +1,18 @@
+import { createSlice } from "@reduxjs/toolkit";
+
+const counterSlice = createSlice({
+  name: "counter",
+  //   this is a state for holding data
+  initialState: {
+    count: 0,
+  },
+  //   here is the action for updating state
+  reducers: {
+    increment: (state) => {
+      state.count++;
+    },
+    decrement: (state) => {
+      state.count--;
+    },
+  },
+});
